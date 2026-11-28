@@ -1,9 +1,15 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - .nojekyll
 
 website:
   title: "Eftim Popovski"
+  site-url: "https://e-popovski.github.io/website/"
+  repo-url: "https://github.com/e-popovski/website"
+  open-graph: true
+  twitter-card: true
   navbar:
     left:
       - text: Home
@@ -17,13 +23,33 @@ website:
     right:
       - icon: linkedin
         href: https://www.linkedin.com/in/eftim-popovski-69b563119/
+        aria-label: LinkedIn
       - icon: github
         href: https://github.com/e-popovski
+        aria-label: GitHub
+      - icon: envelope
+        href: mailto:eftimpopovski@hotmail.com
+        aria-label: Email
+  page-footer:
+    left: "© 2026 Eftim Popovski"
+    right:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/eftim-popovski-69b563119/
+        aria-label: LinkedIn
+      - icon: github
+        href: https://github.com/e-popovski
+        aria-label: GitHub
+      - icon: envelope
+        href: mailto:eftimpopovski@hotmail.com
+        aria-label: Email
   search:
     location: navbar
     type: overlay
 
 format:
   html:
-    theme: spacelab
+    theme:
+      light: spacelab
+      dark: slate
+    css: styles.css
     toc: true

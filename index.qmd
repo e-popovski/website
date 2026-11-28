@@ -1,7 +1,9 @@
 ---
 title: "Eftim Popovski"
-image: profile.jpg   # optional
+image: profile.jpg
+toc: false
 about:
+  id: hero-heading
   template: trestles
   image-shape: round
   image-width: 300px
@@ -17,8 +19,41 @@ about:
       href: "mailto:eftimpopovski@hotmail.com"
 ---
 
-I am a **Mechnical Engineer** and **GIS Expert** specializing in **energy systems, resource efficiency, and district heating**. With **more than a decade** of applied research, consulting, and hands-on **HVAC** engineering experience. I work on the techno-economic assessment of renewable heat supply technologies and contribute to municipal heat planning across Germany and Europe.
+::: {#hero-heading}
+I am a **Mechanical Engineer** and **GIS Expert** specializing in **energy systems, resource efficiency, and district heating**. With **more than a decade** of applied research, consulting, and hands-on **HVAC** engineering experience, I work on the techno-economic assessment of renewable heat supply technologies and contribute to municipal heat planning across Germany and Europe.
 
-I have completed my **PhD at Albert Ludwig University of Freiburg** with the focus on **modelling and integration of renewable heating solutions into existing district energy networks**. I am particularly passionate about applying **GIS** spatial data analysis to energy system research, as it allows me to visualize spatial dynamics and uncover insights that are critical for sustainable urban and regional planning. I continue to enjoy visiting construction sites to stay closely connected to the practical implementation of energy and HVAC solutions.
+I have completed my **PhD at Albert Ludwig University of Freiburg** with a focus on **modelling and integration of renewable heating solutions into existing district energy networks**. I am particularly passionate about applying **GIS** spatial data analysis to energy system research, as it allows me to visualize spatial dynamics and uncover insights that are critical for sustainable urban and regional planning. I continue to enjoy visiting construction sites to stay closely connected to the practical implementation of energy and HVAC solutions.
 
-Currently leveraging this expertise at Gradyent as a Solutions Lead,where I deploy real-time Digital Twin software to optimize district heating networks.
+Currently leveraging this expertise at **Gradyent** as a **Solutions Lead**, where I deploy real-time Digital Twin software to optimize district heating networks.
+
+::: {.quick-nav-links}
+[Selected Projects](projects.qmd){.btn .btn-primary .btn-sm}
+[Publications](publications.qmd){.btn .btn-outline-primary .btn-sm}
+[Curriculum Vitae](cv.qmd){.btn .btn-outline-primary .btn-sm}
+:::
+:::
+
+## Core Focus Areas
+
+::: {.grid .section-cards}
+::: {.g-col-12 .g-col-md-4}
+::: {.info-card}
+### Municipal Heat Planning
+Supporting cities and regions across Germany and Austria with spatial heat demand analysis, decarbonization pathways, and strategic heat masterplans.
+:::
+:::
+
+::: {.g-col-12 .g-col-md-4}
+::: {.info-card}
+### District Heating & Renewables
+Techno-economic modelling of solar district heating, large-scale heat pumps, and integration of renewable heat into existing networks.
+:::
+:::
+
+::: {.g-col-12 .g-col-md-4}
+::: {.info-card}
+### GIS & Energy Modeling
+Combining QGIS spatial analysis with Python, SQL, and Power BI to uncover spatial dynamics for sustainable urban and regional planning.
+:::
+:::
+:::

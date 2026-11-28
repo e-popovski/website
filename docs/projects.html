@@ -37,10 +37,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dc55a5b9e770e841cd82e46aadbfb9b0.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dc55a5b9e770e841cd82e46aadbfb9b0.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b651517ce65839d647a86e2780455cfb.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dc55a5b9e770e841cd82e46aadbfb9b0.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-2e781afaaf7e055d9dabd3834f628d82.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-2e781afaaf7e055d9dabd3834f628d82.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-bae33c85dea990b555726d9e885fc0e5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-2e781afaaf7e055d9dabd3834f628d82.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -69,9 +73,176 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 
 
+<link rel="stylesheet" href="styles.css">
+<meta property="og:title" content="Selected Projects – Eftim Popovski">
+<meta property="og:site_name" content="Eftim Popovski">
+<meta name="twitter:title" content="Selected Projects – Eftim Popovski">
+<meta name="twitter:card" content="summary">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -109,18 +280,24 @@ ul.task-list li input[type="checkbox"] {
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item compact">
-    <a class="nav-link" href="https://www.linkedin.com/in/eftim-popovski-69b563119/"> <i class="bi bi-linkedin" role="img">
+    <a class="nav-link" href="https://www.linkedin.com/in/eftim-popovski-69b563119/"> <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
 </i> 
 <span class="menu-text"></span></a>
   </li>  
   <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/e-popovski"> <i class="bi bi-github" role="img">
+    <a class="nav-link" href="https://github.com/e-popovski"> <i class="bi bi-github" role="img" aria-label="GitHub">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="mailto:eftimpopovski@hotmail.com"> <i class="bi bi-envelope" role="img" aria-label="Email">
 </i> 
 <span class="menu-text"></span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
 </div>
       </div> <!-- /container-fluid -->
     </nav>
@@ -134,14 +311,15 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#municipal-heat-planning" id="toc-municipal-heat-planning" class="nav-link active" data-scroll-target="#municipal-heat-planning">Municipal Heat Planning</a></li>
-  <li><a href="#transformation-studies-and-energy-concepts" id="toc-transformation-studies-and-energy-concepts" class="nav-link" data-scroll-target="#transformation-studies-and-energy-concepts">Transformation studies and Energy Concepts</a></li>
-  <li><a href="#research-consulting" id="toc-research-consulting" class="nav-link" data-scroll-target="#research-consulting">Research &amp; Consulting</a></li>
+  <li><a href="#municipal-heat-planning-1" id="toc-municipal-heat-planning-1" class="nav-link active" data-scroll-target="#municipal-heat-planning-1">Municipal Heat Planning</a></li>
+  <li><a href="#transformation-studies-and-energy-concepts" id="toc-transformation-studies-and-energy-concepts" class="nav-link" data-scroll-target="#transformation-studies-and-energy-concepts">Transformation Studies and Energy Concepts</a></li>
+  <li><a href="#research-consulting-1" id="toc-research-consulting-1" class="nav-link" data-scroll-target="#research-consulting-1">Research &amp; Consulting</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
+
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -162,42 +340,62 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="municipal-heat-planning" class="level2">
-<h2 class="anchored" data-anchor-id="municipal-heat-planning">Municipal Heat Planning</h2>
+<div class="grid section-cards">
+<div class="g-col-12 g-col-md-4">
+<section id="municipal-heat-planning" class="level3 info-card">
+<h3 class="anchored" data-anchor-id="municipal-heat-planning">Municipal Heat Planning</h3>
+<p>Strategic heat planning for German and Austrian cities, from Frankfurt and Nuremberg to Innsbruck and Lausitz.</p>
+</section>
+</div>
+<div class="g-col-12 g-col-md-4">
+<section id="transformation-studies" class="level3 info-card">
+<h3 class="anchored" data-anchor-id="transformation-studies">Transformation Studies</h3>
+<p>Regional decarbonization roadmaps, heritage-area concepts, and state-level heating transition strategies.</p>
+</section>
+</div>
+<div class="g-col-12 g-col-md-4">
+<section id="research-consulting" class="level3 info-card">
+<h3 class="anchored" data-anchor-id="research-consulting">Research &amp; Consulting</h3>
+<p>European regulatory analyses, digital energy flexibility, Efficiency First, and international energy transition projects.</p>
+</section>
+</div>
+</div>
+<section id="municipal-heat-planning-1" class="level2">
+<h2 class="anchored" data-anchor-id="municipal-heat-planning-1">Municipal Heat Planning</h2>
 <ul>
-<li>Innsbruck – <a href="https://irees.de/en/2023/05/02/municipal-heat-plan-for-the-city-of-innsbruck">Project link</a></li>
-<li>Nuremberg – <a href="https://irees.de/en/2024/03/12/municipal-heat-planning-nuremberg/">Project link</a></li>
-<li>Zirndorf – <a href="https://irees.de/en/2023/10/27/municipal-heat-supply-plan-for-the-city-of-zirndorf/">Project link</a></li>
-<li>Neumarkt i.d. Oberpfalz – <a href="https://irees.de/en/2024/08/28/municipal-heat-plan-for-the-city-of-neumarkt/">Project link</a></li>
-<li>Frankfurt - <a href="https://irees.de/2025/04/07/kommunale-waermeplanung-der-stadt-frankfurt-am-main/">Project link</a></li>
-<li>Bad Bergzabern - <a href="https://irees.de/2024/07/31/kwp-bad-bergzabern/">Project link</a></li>
-<li>Lausitz - <a href="https://irees.de/2025/07/21/kwp-lausitz/">Project link</a></li>
+<li><span class="badge-year">2025</span> Frankfurt – <a href="https://irees.de/2025/04/07/kommunale-waermeplanung-der-stadt-frankfurt-am-main/">Project link</a></li>
+<li><span class="badge-year">2025</span> Lausitz – <a href="https://irees.de/2025/07/21/kwp-lausitz/">Project link</a></li>
+<li><span class="badge-year">2024</span> Neumarkt i.d. Oberpfalz – <a href="https://irees.de/en/2024/08/28/municipal-heat-plan-for-the-city-of-neumarkt/">Project link</a></li>
+<li><span class="badge-year">2024</span> Bad Bergzabern – <a href="https://irees.de/2024/07/31/kwp-bad-bergzabern/">Project link</a></li>
+<li><span class="badge-year">2024</span> Nuremberg – <a href="https://irees.de/en/2024/03/12/municipal-heat-planning-nuremberg/">Project link</a></li>
+<li><span class="badge-year">2023</span> Zirndorf – <a href="https://irees.de/en/2023/10/27/municipal-heat-supply-plan-for-the-city-of-zirndorf/">Project link</a></li>
+<li><span class="badge-year">2023</span> Innsbruck – <a href="https://irees.de/en/2023/05/02/municipal-heat-plan-for-the-city-of-innsbruck">Project link</a></li>
 </ul>
 </section>
 <section id="transformation-studies-and-energy-concepts" class="level2">
-<h2 class="anchored" data-anchor-id="transformation-studies-and-energy-concepts">Transformation studies and Energy Concepts</h2>
+<h2 class="anchored" data-anchor-id="transformation-studies-and-energy-concepts">Transformation Studies and Energy Concepts</h2>
 <ul>
-<li>Heat Masterplan Osnabrück – <a href="https://irees.de/en/2022/07/26/heat-master-plan-osnabrueck-2/">Project link</a></li>
-<li>Transformation study on the decarbonization of heat supply in the region of Hoyerswerda, Weißwasser and Spremberg by 2050 - <a href="https://www.waermewende-lausitz.de/s/wp-content/uploads/sites/8/2023/09/SKL_Bericht_Kurzfassung_FINAL.pdf">Report</a></li>
-<li>Energy concept for the educational and cultural district in Innsbruck - <a href="https://irees.de/2023/12/07/energiekonzept-des-bildungs-und-kulturquartiers-in-innsbruck/">Project link</a></li>
-<li>Scientific support for “Climate-neutral industry” Austria - <a href="https://irees.de/2021/05/27/wissenschaftliche-begleitung-klimaneutrale-industrie-oesterreich/">Project link</a></li>
-<li>Heat supply in protected areas in Berlin- <a href="https://irees.de/2025/07/22/umsetzungsstrategie-fuer-eine-zukunftsfaehige-waermeversorgung-in-milieuschutzgebieten/">Project link</a></li>
-<li>Energy supply concepts for selected areas in Munich- <a href="https://irees.de/2025/03/24/strategische-energieversorgungskonzepte-fuer-pruefgebietscluster-der-waermeplanung/">Project link</a></li>
-<li>Saarland state strategy for the heating transition <a href="https://irees.de/2025/08/05/landesstrategie-waermewende-saarland/">Project link</a></li>
+<li><span class="badge-year">2025</span> Saarland state strategy for the heating transition – <a href="https://irees.de/2025/08/05/landesstrategie-waermewende-saarland/">Project link</a></li>
+<li><span class="badge-year">2025</span> Heat supply in protected areas in Berlin – <a href="https://irees.de/2025/07/22/umsetzungsstrategie-fuer-eine-zukunftsfaehige-waermeversorgung-in-milieuschutzgebieten/">Project link</a></li>
+<li><span class="badge-year">2025</span> Energy supply concepts for selected areas in Munich – <a href="https://irees.de/2025/03/24/strategische-energieversorgungskonzepte-fuer-pruefgebietscluster-der-waermeplanung/">Project link</a></li>
+<li><span class="badge-year">2023</span> Energy concept for the educational and cultural district in Innsbruck – <a href="https://irees.de/2023/12/07/energiekonzept-des-bildungs-und-kulturquartiers-in-innsbruck/">Project link</a></li>
+<li><span class="badge-year">2023</span> Transformation study on the decarbonization of heat supply in the region of Hoyerswerda, Weißwasser and Spremberg by 2050 – <a href="https://www.waermewende-lausitz.de/s/wp-content/uploads/sites/8/2023/09/SKL_Bericht_Kurzfassung_FINAL.pdf">Report (PDF)</a></li>
+<li><span class="badge-year">2022</span> Heat Masterplan Osnabrück – <a href="https://irees.de/en/2022/07/26/heat-master-plan-osnabrueck-2/">Project link</a></li>
+<li><span class="badge-year">2021</span> Scientific support for “Climate-neutral industry” Austria – <a href="https://irees.de/2021/05/27/wissenschaftliche-begleitung-klimaneutrale-industrie-oesterreich/">Project link</a></li>
 </ul>
 </section>
-<section id="research-consulting" class="level2">
-<h2 class="anchored" data-anchor-id="research-consulting">Research &amp; Consulting</h2>
+<section id="research-consulting-1" class="level2">
+<h2 class="anchored" data-anchor-id="research-consulting-1">Research &amp; Consulting</h2>
 <ul>
-<li>Overview of District Heating and Cooling Markets and Regulatory Frameworks under the Revised Renewable Energy Directive - <a href="https://op.europa.eu/en/publication-detail/-/publication/4e28b0c8-eac1-11ec-a534-01aa75ed71a1/language-en">Project link</a></li>
-<li>EnTEC: Digitalisation of Energy Flexibility – <a href="https://irees.de/wp-content/uploads/2022/03/MJ0122115ENN.en_.pdf">Project report</a></li>
-<li>Heating Maps for Germany – <a href="https://irees.de/en/2020/06/12/heating-maps-for-germany-en/">Project link</a></li>
+<li>Overview of District Heating and Cooling Markets and Regulatory Frameworks under the Revised Renewable Energy Directive – <a href="https://op.europa.eu/en/publication-detail/-/publication/4e28b0c8-eac1-11ec-a534-01aa75ed71a1/language-en">Project link</a></li>
+<li><span class="badge-year">2022</span> EnTEC: Digitalisation of Energy Flexibility – <a href="https://irees.de/wp-content/uploads/2022/03/MJ0122115ENN.en_.pdf">Project report (PDF)</a></li>
 <li>Energy Efficiency First – <a href="https://enefirst.eu/">Project link</a></li>
-<li>Win4climate – Heat transition in the industry – <a href="https://irees.de/en/2020/06/12/win4climate-heat-transition-in-the-industry/">Project link</a></li>
-<li>ESCALATE - Decarbonising Heating and Cooling Systems - <a href="https://escalate-project.eu/">Project link</a></li>
-<li>GIZ Technical assistance for renewable energy and energy efficiency suport for municipalities and universities in Turkey - <a href="https://irees.de/en/2020/06/15/technical-assistance-for-renewable-energy-and-energy-efficiency-support-for-the-municipalities-and-universities-en/">Project link</a></li>
-<li>GIZ Sustainable Heating in China - <a href="https://irees.de/en/2020/06/12/sustainable-heating-china-en/">Project link</a></li>
-<li>Scale-up of Renewable Energy for power generation in the Western Balkan countries <a href="https://irees.de/en/2020/06/10/scale-up-of-renewable-energy-for-power-generation-in-the-western-balkan-countries/">Project link</a></li>
+<li>ESCALATE – Decarbonising Heating and Cooling Systems – <a href="https://escalate-project.eu/">Project link</a></li>
+<li><span class="badge-year">2020</span> Heating Maps for Germany – <a href="https://irees.de/en/2020/06/12/heating-maps-for-germany-en/">Project link</a></li>
+<li><span class="badge-year">2020</span> Win4climate – Heat transition in the industry – <a href="https://irees.de/en/2020/06/12/win4climate-heat-transition-in-the-industry/">Project link</a></li>
+<li><span class="badge-year">2020</span> GIZ Technical assistance for renewable energy and energy efficiency support for municipalities and universities in Turkey – <a href="https://irees.de/en/2020/06/15/technical-assistance-for-renewable-energy-and-energy-efficiency-support-for-the-municipalities-and-universities-en/">Project link</a></li>
+<li><span class="badge-year">2020</span> GIZ Sustainable Heating in China – <a href="https://irees.de/en/2020/06/12/sustainable-heating-china-en/">Project link</a></li>
+<li><span class="badge-year">2020</span> Scale-up of Renewable Energy for power generation in the Western Balkan countries – <a href="https://irees.de/en/2020/06/10/scale-up-of-renewable-energy-for-power-generation-in-the-western-balkan-countries/">Project link</a></li>
 </ul>
 
 
@@ -206,6 +404,19 @@ ul.task-list li input[type="checkbox"] {
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
     const anchorJS = new window.AnchorJS();
     anchorJS.options = {
@@ -277,7 +488,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/e-popovski\.github\.io\/website\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -605,6 +816,38 @@ ul.task-list li input[type="checkbox"] {
   });
   </script>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Eftim Popovski</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/eftim-popovski-69b563119/">
+      <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/e-popovski">
+      <i class="bi bi-github" role="img" aria-label="GitHub">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="mailto:eftimpopovski@hotmail.com">
+      <i class="bi bi-envelope" role="img" aria-label="Email">
+</i> 
+    </a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
 
 
 
