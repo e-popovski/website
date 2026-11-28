@@ -32,14 +32,21 @@
     "href": "index.html",
     "title": "Eftim Popovski",
     "section": "",
-    "text": "LinkedIn\n  \n  \n    \n     GitHub\n  \n  \n    \n     Email\n  \n\n  \n  \nI am a Mechanical Engineer and GIS Expert specializing in energy systems, resource efficiency, and district heating. With more than a decade of applied research, consulting, and hands-on HVAC engineering experience, I work on the techno-economic assessment of renewable heat supply technologies and contribute to municipal heat planning across Germany and Europe.\nI have completed my PhD at Albert Ludwig University of Freiburg with a focus on modelling and integration of renewable heating solutions into existing district energy networks. I am particularly passionate about applying GIS spatial data analysis to energy system research, as it allows me to visualize spatial dynamics and uncover insights that are critical for sustainable urban and regional planning. I continue to enjoy visiting construction sites to stay closely connected to the practical implementation of energy and HVAC solutions.\nCurrently leveraging this expertise at Gradyent as a Solutions Lead, where I deploy real-time Digital Twin software to optimize district heating networks.\n\nSelected Projects Publications Curriculum Vitae"
+    "text": "LinkedIn\n  \n  \n    \n     GitHub\n  \n  \n    \n     Email\n  \n  \n    \n     CV (PDF)\n  \n\n  \n  \nI am a Mechanical Engineer (PhD) and GIS Expert with more than a decade of experience across applied energy research, consulting, and hands-on HVAC engineering.\nCurrently, I work at Gradyent as a Solutions Lead, deploying real-time Digital Twin software to optimize and decarbonize district heating networks. Previously, I conducted research at IREES and Fraunhofer ISI on municipal heat planning across Germany and Europe, and completed my PhD at the Albert Ludwig University of Freiburg on modelling and integrating renewable heat into existing district energy networks.\n\nSelected Projects Publications Curriculum Vitae"
   },
   {
     "objectID": "index.html#core-focus-areas",
     "href": "index.html#core-focus-areas",
     "title": "Eftim Popovski",
     "section": "Core Focus Areas",
-    "text": "Core Focus Areas\n\n\n\nMunicipal Heat Planning\nSupporting cities and regions across Germany and Austria with spatial heat demand analysis, decarbonization pathways, and strategic heat masterplans.\n\n\n\n\nDistrict Heating & Renewables\nTechno-economic modelling of solar district heating, large-scale heat pumps, and integration of renewable heat into existing networks.\n\n\n\n\nGIS & Energy Modeling\nCombining QGIS spatial analysis with Python, SQL, and Power BI to uncover spatial dynamics for sustainable urban and regional planning."
+    "text": "Core Focus Areas\n\n\n\n District Heating & Digital Twins\nDeploying real-time Digital Twin software at Gradyent to optimize network temperatures, hydraulics, and heat generation in district heating systems.\n\n\n\n\n Municipal Heat Planning\nSupporting cities and regions across Germany and Austria with spatial heat demand analysis, decarbonization pathways, and strategic heat masterplans.\n\n\n\n\n Renewable Heat Integration\nTechno-economic modelling of solar district heating, large-scale heat pumps, and building retrofit synergies for climate-neutral heat supply.\n\n\n\n\n GIS & Spatial Energy Modeling\nCombining QGIS spatial analysis with Python, SQL, and Power BI to visualize spatial dynamics and turn energy data into actionable urban planning insights."
+  },
+  {
+    "objectID": "index.html#explore-further",
+    "href": "index.html#explore-further",
+    "title": "Eftim Popovski",
+    "section": "Explore Further",
+    "text": "Explore Further\n\n\n\nRecent Publication\nThe role of solar district heat in the energy transition of Germany (Energy, 2024).\nView all publications →\n\n\n\n\nSelected Projects\nHeat plans for Frankfurt, Nuremberg, Innsbruck & European studies (ENEFIRST, ESCALATE).\nBrowse 23 projects →\n\n\n\n\nBackground & CV\nEducation, research and engineering experience, technical skills, and downloadable PDF CV.\nView full CV →"
   },
   {
     "objectID": "cv.html",
