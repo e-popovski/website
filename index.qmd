@@ -20,7 +20,7 @@ about:
       href: "mailto:eftimpopovski@hotmail.com"
     - icon: file-earmark-pdf
       text: CV (PDF)
-      href: Eftim_Popovski_CV_eng_neu.pdf
+      href: "https://e-popovski.github.io/website/Eftim_Popovski_CV_eng_neu.pdf"
 ---
 
 ::: {#hero-heading}

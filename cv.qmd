@@ -19,7 +19,7 @@ Prefer a printable version? Download the full CV as a PDF.
   - Lead implementation of real-time Digital Twin solutions to optimize large-scale district heating networks(temperatures, hydraulics, heat generation) and improve overall energy efficiency.
   - Collaborate with energy companies and municipal utilities to integrate real-time data analytics for peak-load reduction strategies.
 
-- **Senior Researcher** – IREES, Karlsruhe (2019–present)
+- **Senior Researcher** – IREES, Karlsruhe (2019–2025)
   - Applied research and consulting on renewable heating and municipal heat planning
   - Led multiple projects on municipal heat planning, district heating and cooling
   - Developed GIS tools and models for urban energy planning
