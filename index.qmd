@@ -1,12 +1,13 @@
 ---
 title: "Eftim Popovski"
+subtitle: "PhD · Solutions Lead at Gradyent · Energy Systems & District Heating"
 image: profile.jpg
 toc: false
 about:
   id: hero-heading
   template: trestles
   image-shape: round
-  image-width: 300px
+  image-width: 280px
   links:
     - icon: linkedin
       text: LinkedIn
@@ -17,14 +18,15 @@ about:
     - icon: envelope
       text: Email
       href: "mailto:eftimpopovski@hotmail.com"
+    - icon: file-earmark-pdf
+      text: CV (PDF)
+      href: Eftim_Popovski_CV_eng_neu.pdf
 ---
 
 ::: {#hero-heading}
-I am a **Mechanical Engineer** and **GIS Expert** specializing in **energy systems, resource efficiency, and district heating**. With **more than a decade** of applied research, consulting, and hands-on **HVAC** engineering experience, I work on the techno-economic assessment of renewable heat supply technologies and contribute to municipal heat planning across Germany and Europe.
+I am a **Mechanical Engineer (PhD)** and **GIS Expert** with **more than a decade** of experience across applied energy research, consulting, and hands-on **HVAC** engineering.
 
-I have completed my **PhD at Albert Ludwig University of Freiburg** with a focus on **modelling and integration of renewable heating solutions into existing district energy networks**. I am particularly passionate about applying **GIS** spatial data analysis to energy system research, as it allows me to visualize spatial dynamics and uncover insights that are critical for sustainable urban and regional planning. I continue to enjoy visiting construction sites to stay closely connected to the practical implementation of energy and HVAC solutions.
-
-Currently leveraging this expertise at **Gradyent** as a **Solutions Lead**, where I deploy real-time Digital Twin software to optimize district heating networks.
+Currently, I work at **Gradyent** as a **Solutions Lead**, deploying real-time **Digital Twin** software to optimize and decarbonize district heating networks. Previously, I conducted research at **IREES** and **Fraunhofer ISI** on municipal heat planning across Germany and Europe, and completed my **PhD at the Albert Ludwig University of Freiburg** on modelling and integrating renewable heat into existing district energy networks.
 
 ::: {.quick-nav-links}
 [Selected Projects](projects.qmd){.btn .btn-primary .btn-sm}
@@ -33,27 +35,94 @@ Currently leveraging this expertise at **Gradyent** as a **Solutions Lead**, whe
 :::
 :::
 
+::: {.column-body-outset}
+::: {.grid .stat-strip}
+::: {.g-col-6 .g-col-md-3}
+::: {.stat-card}
+**10+ Years**  
+Energy systems, HVAC & consulting
+:::
+:::
+::: {.g-col-6 .g-col-md-3}
+::: {.stat-card}
+**PhD (2024)**  
+University of Freiburg
+:::
+:::
+::: {.g-col-6 .g-col-md-3}
+::: {.stat-card}
+**20+ Projects**  
+Municipal & EU heat planning
+:::
+:::
+::: {.g-col-6 .g-col-md-3}
+::: {.stat-card}
+**6 Journal Papers**  
+Energy, Smart Energy & Energy Policy
+:::
+:::
+:::
+
 ## Core Focus Areas
 
 ::: {.grid .section-cards}
-::: {.g-col-12 .g-col-md-4}
+::: {.g-col-12 .g-col-md-6}
 ::: {.info-card}
-### Municipal Heat Planning
+### <i class="bi bi-cpu text-primary"></i> District Heating & Digital Twins
+Deploying real-time Digital Twin software at Gradyent to optimize network temperatures, hydraulics, and heat generation in district heating systems.
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.info-card}
+### <i class="bi bi-buildings text-primary"></i> Municipal Heat Planning
 Supporting cities and regions across Germany and Austria with spatial heat demand analysis, decarbonization pathways, and strategic heat masterplans.
 :::
 :::
 
-::: {.g-col-12 .g-col-md-4}
+::: {.g-col-12 .g-col-md-6}
 ::: {.info-card}
-### District Heating & Renewables
-Techno-economic modelling of solar district heating, large-scale heat pumps, and integration of renewable heat into existing networks.
+### <i class="bi bi-sun text-primary"></i> Renewable Heat Integration
+Techno-economic modelling of solar district heating, large-scale heat pumps, and building retrofit synergies for climate-neutral heat supply.
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.info-card}
+### <i class="bi bi-geo-alt text-primary"></i> GIS & Spatial Energy Modeling
+Combining QGIS spatial analysis with Python, SQL, and Power BI to visualize spatial dynamics and turn energy data into actionable urban planning insights.
+:::
+:::
+:::
+
+## Explore Further
+
+::: {.grid .section-cards}
+::: {.g-col-12 .g-col-md-4}
+::: {.info-card .highlight-card}
+### Recent Publication
+*The role of solar district heat in the energy transition of Germany* (*Energy*, 2024).
+
+[View all publications →](publications.qmd)
 :::
 :::
 
 ::: {.g-col-12 .g-col-md-4}
-::: {.info-card}
-### GIS & Energy Modeling
-Combining QGIS spatial analysis with Python, SQL, and Power BI to uncover spatial dynamics for sustainable urban and regional planning.
+::: {.info-card .highlight-card}
+### Selected Projects
+Heat plans for Frankfurt, Nuremberg, Innsbruck & European studies (ENEFIRST, ESCALATE).
+
+[Browse 23 projects →](projects.qmd)
+:::
+:::
+
+::: {.g-col-12 .g-col-md-4}
+::: {.info-card .highlight-card}
+### Background & CV
+Education, research and engineering experience, technical skills, and downloadable PDF CV.
+
+[View full CV →](cv.qmd)
+:::
 :::
 :::
 :::
